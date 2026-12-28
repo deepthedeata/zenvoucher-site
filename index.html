@@ -4,91 +4,68 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#ffffff">
-  <title>Zenvoucher: decide at the counter which gift cards to open</title>
-  <meta name="description" content="Reserve discounted gift cards, open them one at a time when you pay, and get unopened ones back.">
+  <title>Zenvoucher: gift cards for less</title>
+  <meta name="description" content="Buy gift cards for food, fashion, electronics and more below their face value. Pay by UPI, or hold a card for 24 hours.">
   <link rel="icon" href="icon-192.png">
+  <link rel="preload" href="anek.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="site.css">
 </head>
 <body>
   <header class="top">
     <a class="brand" href="./"><img src="mark.png" alt=""><span class="wordmark">Zen<b>voucher</b></span></a>
-    <nav><a href="#how">How it works</a><a href="#resale">Resale</a><a href="#safety">Safety</a><a href="#faq">FAQ</a></nav>
-    <a class="btn small" href="https://zenvoucher-production.up.railway.app/app">Sign in</a>
+    <nav><a href="#how">How it works</a><a href="#wallet">Your codes</a><a href="#faq">Questions</a></nav>
+    <a class="btn small" href="https://zenvoucher-production.up.railway.app/app">Open the app</a>
   </header>
 
   <main>
     <section class="hero">
-      <div class="wrap split">
-        <div>
-          <p class="eyebrow">Pre-launch preview. No money is taken.</p>
-          <h1>Save on your bill. <mark>Open a card only</mark> when you pay.</h1>
-          <p class="lead">Reserve discounted gift cards before you shop. At the counter, open them one at a time. Cards you do not open come back to you.</p>
-          <p class="cta"><a class="btn" href="https://zenvoucher-production.up.railway.app/app">Sign in</a><a class="btn outline" href="https://zenvoucher-production.up.railway.app/admin">Admin console</a></p>
-        </div>
-        <img class="phone" src="shots/counter.png" width="390" height="844" alt="The counter screen with a short checklist before a card is opened">
-      </div>
-    </section>
-
-    <section id="shop" class="wrap">
-      <h2>Buy gift cards online too</h2>
-      <p>Search by brand or amount, buy what you need, or hold cards for 24 hours and pay later. Food, fashion, electronics and entertainment brands. You do not have to be at a store.</p>
-    </section>
-
-    <section id="how" class="wrap">
-      <h2>Three steps at the store</h2>
-      <ol class="steps">
-        <li><b>1</b><h3>Reserve</h3><p>Enter your expected bill. We suggest cards just below it. Codes stay hidden.</p></li>
-        <li><b>2</b><h3>Check, then open</h3><p>Confirm the cashier takes gift cards and your items qualify. Open one card.</p></li>
-        <li><b>3</b><h3>Pay or stop</h3><p>Used it? Open the next. Store refused? Every unopened card is released.</p></li>
-      </ol>
-    </section>
-
-    <section class="band">
-      <div class="wrap split">
-        <img class="phone" src="shots/buy.png" width="390" height="844" alt="Cards suggested for an expected bill, with the amount to pay">
-        <div>
-          <h2>Know the price before you commit</h2>
-          <p>The app shows the card value, what you pay and what you save. If a resale card is cheaper, it is offered first and clearly labelled.</p>
-          <ul class="ticks"><li>One reservation at a time, with a clear limit</li><li>A warning in plain words before every reveal</li><li>A full record of blocked, charged and returned money</li></ul>
-        </div>
-      </div>
-    </section>
-
-    <section id="resale" class="wrap split">
       <div>
-        <h2>Opened a card you could not use?</h2>
-        <p>It is yours. Keep it for later, or list a fresh card once for the price you paid. You are paid after the next buyer uses it. The buyer gets an extra 1% off.</p>
-        <p class="note"><strong>Be clear about this:</strong> the money is not instant, and a sale is not guaranteed.</p>
+        <h1>Pay less than the card is <mark>worth</mark></h1>
+        <p class="lead">Gift cards for food, fashion, electronics and more, sold below face value. You see the saving before you pay.</p>
+        <p class="cta"><a class="btn" href="https://zenvoucher-production.up.railway.app/app">Browse gift cards</a><a class="btn outline" href="#how">How it works</a></p>
       </div>
-      <img class="phone" src="shots/cards.png" width="390" height="844" alt="An unused card with the options to view it or sell it">
+      <div class="fan"><span class="cover c1" aria-hidden="true"><svg class="wrap" viewBox="0 0 160 100" preserveAspectRatio="xMaxYMin slice" aria-hidden="true"><path class="band" d="M0 27h160v9H0zM115 0h9v100h-9z"/><path class="loop" d="M119 31C108 12 90 10 90 21s16 13 29 10zM120 31c11-19 29-21 29-10s-16 13-29 10z"/><path class="tail" d="M118 32l-13 21 8-1 4 6 5-25zM121 32l13 21-8-1-4 6-5-25z"/><circle class="knot" cx="119.500" cy="31" r="5.500"/></svg><b>Food</b><i>Gift card</i></span><span class="cover c3" aria-hidden="true"><svg class="wrap" viewBox="0 0 160 100" preserveAspectRatio="xMaxYMin slice" aria-hidden="true"><path class="band" d="M0 27h160v9H0zM115 0h9v100h-9z"/><path class="loop" d="M119 31C108 12 90 10 90 21s16 13 29 10zM120 31c11-19 29-21 29-10s-16 13-29 10z"/><path class="tail" d="M118 32l-13 21 8-1 4 6 5-25zM121 32l13 21-8-1-4 6-5-25z"/><circle class="knot" cx="119.500" cy="31" r="5.500"/></svg><b>Fashion</b><i>Gift card</i></span><span class="cover c2" aria-hidden="true"><svg class="wrap" viewBox="0 0 160 100" preserveAspectRatio="xMaxYMin slice" aria-hidden="true"><path class="band" d="M0 27h160v9H0zM115 0h9v100h-9z"/><path class="loop" d="M119 31C108 12 90 10 90 21s16 13 29 10zM120 31c11-19 29-21 29-10s-16 13-29 10z"/><path class="tail" d="M118 32l-13 21 8-1 4 6 5-25zM121 32l13 21-8-1-4 6-5-25z"/><circle class="knot" cx="119.500" cy="31" r="5.500"/></svg><b>Electronics</b><i>Gift card</i></span></div>
     </section>
 
-    <section id="safety" class="band">
-      <div class="wrap">
-        <h2>Built to settle disputes fairly</h2>
-        <div class="grid">
-          <article><h3>Balance checked first</h3><p>A card is checked just before it is shown. An empty card is not charged.</p></article>
-          <article><h3>Time of use decides</h3><p>Spent before you opened it: the seller is at fault. After: the buyer is.</p></article>
-          <article><h3>Codes protected</h3><p>Codes are encrypted, hidden from staff, and every read is logged.</p></article>
-          <article><h3>A person reviews reports</h3><p>Seller payment is held while a problem is looked at.</p></article>
+    <section id="how" class="page split">
+      <img class="phone" src="shots/shop.png" width="390" height="844" alt="The shop, with a discount shown on each gift card">
+      <div>
+        <h2>From cart to code in three steps</h2>
+        <ol class="steps">
+          <li><b>1</b><div><h3>Pick a card</h3><p>Search by brand or amount. Each card shows its discount and the price you pay.</p></div></li>
+          <li><b>2</b><div><h3>Pay by UPI, or hold it</h3><p>Scan one QR with any UPI app. Not ready? Hold the card free for 24 hours.</p></div></li>
+          <li><b>3</b><div><h3>Unwrap the code</h3><p>It appears in your wallet once your payment is confirmed.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="wallet" class="band">
+      <div class="page split flip">
+        <div>
+          <h2>Your code stays yours</h2>
+          <p>Codes are encrypted and hidden until you open them. Your wallet keeps every card, order and expiry date together.</p>
+          <ul class="ticks"><li>The price and saving are shown before you pay</li><li>Send a card as a gift with your own message</li><li>Every payment has a record you can check</li></ul>
         </div>
+        <img class="phone" src="shots/code.png" width="390" height="844" alt="A paid order in the wallet with its gift card code">
       </div>
     </section>
 
-    <section id="faq" class="wrap">
+    <section id="faq" class="page narrow">
       <h2>Questions</h2>
-      <details><summary>Do I get my money back if the store refuses an opened card?</summary><p>Not instantly. The card stays yours. You can use it later or list it for sale. Unopened cards are released.</p></details>
-      <details><summary>Which store does this work with?</summary><p>The counter flow is designed around Shoppers Stop, and the online shop lists several brands. Zenvoucher is not affiliated with or endorsed by any of them.</p></details>
-      <details><summary>Can I use it today?</summary><p>It is in private preview. Only invited logins can get in. Payments are simulated, so no money is taken and the sample cards cannot be used in stores.</p></details>
-      <details><summary>Can I resell a card I bought from another user?</summary><p>No. A card is resold once. A second resale would put one more person in possession of the code.</p></details>
+      <details><summary>Can I use it today?</summary><p>Zenvoucher is a private pilot. You need an account from our team to sign in.</p></details>
+      <details><summary>How do I pay?</summary><p>Scan the QR on the payment screen, then enter the UPI reference number. We check it with the bank before your code appears.</p></details>
+      <details><summary>What does holding a card cost?</summary><p>Nothing. The card is kept for you for 24 hours, then goes back on sale if you have not paid.</p></details>
+      <details><summary>Are you connected to these brands?</summary><p>No. Brand names are shown to identify the cards. Zenvoucher is not affiliated with or endorsed by any of them.</p></details>
     </section>
+
+    <section class="last"><img src="mark.png" alt="" width="240" height="159"><h2>Find a card worth giving</h2><a class="btn" href="https://zenvoucher-production.up.railway.app/app">Open the app</a></section>
   </main>
 
   <footer>
-    <div class="wrap">
-      <p class="brand"><img src="mark.png" alt=""><span class="wordmark">Zen<b>voucher</b></span></p>
-      <p>Pilot preview. Terms, privacy notice and grievance officer will be published before launch.</p>
-      <p><a href="https://zenvoucher-production.up.railway.app/app">Sign in</a> · <a href="https://zenvoucher-production.up.railway.app/admin">Admin console</a></p>
+    <div class="page">
+      <span class="wordmark">Zen<b>voucher</b></span>
+      <p>Private pilot. Terms, privacy notice and grievance officer will be published before launch.</p>
+      <p><a href="https://zenvoucher-production.up.railway.app/app">Sign in</a><a href="https://zenvoucher-production.up.railway.app/app#/help">Help and complaints</a></p>
     </div>
   </footer>
 </body>
